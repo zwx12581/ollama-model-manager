@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ollama-model-manager"
+version = "0.1.0"
+description = "管理 Ollama 本地模型的命令行 / 图形工具：列表、下载、删除、查看详情"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "zwx12581" }]
+dependencies = []
+
+[project.scripts]
+ollama-model-manager = "ollama_model_manager.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ollama_model_manager*"]
