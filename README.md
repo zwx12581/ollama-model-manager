@@ -28,7 +28,7 @@
 获取源码后可直接运行，无需安装：
 
 ```bash
-git clone <仓库地址>
+git clone https://github.com/zwx12581/ollama-model-manager.git
 cd ollama-model-manager
 python -m ollama_model_manager list
 ```
